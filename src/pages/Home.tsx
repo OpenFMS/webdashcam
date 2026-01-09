@@ -1,10 +1,6 @@
 import Navbar from "@/components/Navbar";
 import Hero from "@/components/sections/Hero";
-import Features from "@/components/sections/Features";
-import Privacy from "@/components/sections/Privacy";
-import Formats from "@/components/sections/Formats";
-import Compare from "@/components/sections/Compare";
-import Contact from "@/components/sections/Contact";
+import Download from "@/components/sections/Download";
 import Footer from "@/components/Footer";
 
 export default function Home() {
@@ -13,11 +9,7 @@ export default function Home() {
       <Navbar />
       <main>
         <Hero />
-        <Features />
-        <Privacy />
-        <Formats />
-        <Compare />
-        <Contact />
+        <Download />
       </main>
       <Footer />
     </div>

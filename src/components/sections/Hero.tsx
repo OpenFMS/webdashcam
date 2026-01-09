@@ -4,8 +4,8 @@ import { motion } from "framer-motion";
 import HeroImage from "@/assets/hero.jpg";
 
 export default function Hero() {
-  const scrollToContact = () => {
-    const element = document.querySelector("#contact");
+  const scrollToDownload = () => {
+    const element = document.querySelector("#download");
     if (element) {
       element.scrollIntoView({ behavior: "smooth" });
     }
@@ -34,18 +34,18 @@ export default function Hero() {
           className="flex-1 text-center md:text-left"
         >
           <h1 className="text-4xl md:text-6xl font-display font-bold leading-tight mb-6">
-            <span className="text-primary">Open</span> Your Dashcam
+            <span className="text-primary">Dashcam</span> Player
             <br />
-            Videos in the <span className="text-primary">Browser</span>
+            & <span className="text-primary">GPS</span> Viewer
           </h1>
           <p className="text-lg md:text-xl text-muted-foreground mb-8 max-w-xl mx-auto md:mx-0">
             {CONTENT.hero.subtitle}
           </p>
           <div className="flex flex-col sm:flex-row items-center gap-4 justify-center md:justify-start">
-            <Button 
-              size="lg" 
+            <Button
+              size="lg"
               className="text-lg px-8 shadow-lg shadow-primary/20 hover:shadow-primary/40 transition-all"
-              onClick={scrollToContact}
+              onClick={scrollToDownload}
             >
               {CONTENT.hero.cta.primary}
             </Button>
@@ -60,7 +60,7 @@ export default function Hero() {
           className="flex-1 w-full max-w-2xl"
         >
           <div className="relative rounded-xl overflow-hidden border border-primary/20 shadow-2xl shadow-primary/10 bg-card/50 backdrop-blur-sm p-2">
-             <img
+            <img
               src={HeroImage}
               alt="WebDashcam Interface"
               className="w-full rounded-lg"

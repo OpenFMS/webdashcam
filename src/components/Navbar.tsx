@@ -57,8 +57,8 @@ export default function Navbar() {
         </div>
 
         <div className="hidden md:flex items-center gap-4">
-          <Button onClick={() => scrollToSection("#contact")}>
-            Request Early Access
+          <Button onClick={() => scrollToSection("#download")}>
+            Download Now
           </Button>
         </div>
 
@@ -86,8 +86,8 @@ export default function Navbar() {
               {item.label}
             </button>
           ))}
-          <Button className="w-full" onClick={() => scrollToSection("#contact")}>
-            Request Early Access
+          <Button className="w-full" onClick={() => scrollToSection("#download")}>
+            Download Now
           </Button>
         </div>
       )}
