@@ -2,7 +2,7 @@ import { useState, useEffect } from "react";
 import { CONTENT } from "@/lib/content";
 import { cn } from "@/lib/utils";
 
-const Logo = "/DashCamPlayer.png";
+import Logo from "@/assets/logo.png";
 
 export default function Navbar() {
   const [isScrolled, setIsScrolled] = useState(false);
