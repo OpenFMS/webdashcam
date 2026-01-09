@@ -1,0 +1,15 @@
+{
+    "version": "v1.0.0 Beta",
+    "downloads": [
+        {
+            "os": "mac",
+            "label": "Download for macOS",
+            "url": "https://github.com/your-org/dashcamplayer/releases/download/v1.0.0-beta/DashcamPlayer-1.0.0-mac.dmg"
+        },
+        {
+            "os": "windows",
+            "label": "Download for Windows",
+            "url": "https://github.com/your-org/dashcamplayer/releases/download/v1.0.0-beta/DashcamPlayer-1.0.0-win.exe"
+        }
+    ]
+}

@@ -1,6 +1,7 @@
 import { Button } from "@/components/ui/button";
 import { CONTENT } from "@/lib/content";
 import { Download as DownloadIcon, Monitor, Command } from "lucide-react";
+import ReleaseInfo from "@/lib/version.json";
 
 export default function Download() {
     return (
@@ -14,14 +15,14 @@ export default function Download() {
                 </p>
 
                 <div className="flex flex-col sm:flex-row justify-center gap-6">
-                    {CONTENT.download.buttons.map((btn) => (
+                    {ReleaseInfo.downloads.map((btn) => (
                         <Button
                             key={btn.label}
                             size="lg"
                             className="h-auto py-4 px-8 text-lg gap-3"
                             asChild
                         >
-                            <a href={btn.href}>
+                            <a href={btn.url}>
                                 {btn.os === "mac" ? <Command className="w-6 h-6" /> : <Monitor className="w-6 h-6" />}
                                 <div className="flex flex-col items-start leading-none">
                                     <span className="text-xs opacity-70">Get it for</span>
@@ -34,7 +35,7 @@ export default function Download() {
                 </div>
 
                 <p className="mt-8 text-sm text-muted-foreground">
-                    Current Version: {CONTENT.download.version}
+                    Current Version: {ReleaseInfo.version}
                 </p>
             </div>
         </section>

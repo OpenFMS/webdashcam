@@ -14,11 +14,6 @@ export const CONTENT = {
   download: {
     title: "Download DashcamPlayer",
     subtitle: "Start analyzing your drives today. Available for macOS and Windows.",
-    version: "v1.0.0 Beta",
-    buttons: [
-      { label: "Download for macOS", os: "mac", href: "#" },
-      { label: "Download for Windows", os: "windows", href: "#" },
-    ],
   },
   footer: {
     copyright: "© 2026 DashcamPlayer. All rights reserved.",
