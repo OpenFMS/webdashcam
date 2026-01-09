@@ -1,10 +1,7 @@
 export const CONTENT = {
   header: {
     logo: "DashcamPlayer",
-    nav: [
-      { label: "Home", href: "#hero" },
-      { label: "Download", href: "#download" },
-    ],
+    nav: [],
   },
   hero: {
     title: "View & Manage Dashcam Videos with GPS",
